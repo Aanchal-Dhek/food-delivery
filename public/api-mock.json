@@ -1,0 +1,12 @@
+{
+  "menu": {
+    "success": true,
+    "foods": [
+      { "id": 1, "name": "Pizza", "price": 299, "image": "🍕", "description": "Delicious cheese pizza" },
+      { "id": 2, "name": "Burger", "price": 199, "image": "🍔", "description": "Juicy beef burger" },
+      { "id": 3, "name": "Fries", "price": 149, "image": "🍟", "description": "Crispy french fries" },
+      { "id": 4, "name": "Pasta", "price": 249, "image": "🍝", "description": "Italian pasta with sauce" },
+      { "id": 5, "name": "Salad", "price": 179, "image": "🥗", "description": "Fresh garden salad" }
+    ]
+  }
+}
